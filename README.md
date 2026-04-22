@@ -107,8 +107,8 @@ jupyter notebook
 
 **Aditya Raj**
 
-* Aspiring Software Engineer | Backend & AI/ML
-* Skilled in Java, Spring Boot, Python
+* Aspiring AI/ML Engineer
+* Skilled in Python, Machine Learning, and Data Analysis
 
 ---
 
